@@ -9,7 +9,7 @@ For $`N`$ two-level emitters and $`r`$ independent collective lowering profiles,
 Use the [excitation grading](rank-law.md#3-a-stationary-code), write $`P_G`$ for the projector onto the common dark space, and put $`d_G=\dim\mathcal K_G`$. For $`q<1/2`$, let $`\tau_q=\mathrm{diag}(1-q,q)`$ and $`z=q/(1-q)`$. The [weighted kernel argument](https://github.com/GoGoKo699/Loss-Limited-Dark-Memory/blob/main/science/weighted-kernel.md#1-weighted-common-kernel-theorem) gives
 
 ```math
-w_G(q)=\operatorname{Tr}(P_G\tau_q^{\otimes N})\ge (1-z)^r.
+w_G(q)=\mathrm{Tr}(P_G\tau_q^{\otimes N})\ge (1-z)^r.
 ```
 
 For completeness, let $`h_k^{(a)}`$ count the $`k`$-excitation states dark to the first $`a`$ profiles. Commutation makes the next lowering operator a map from the preceding kernel in sector $`k`$ to the preceding kernel in sector $`k-1`$. Rank-nullity gives $`h_k^{(a)}\ge h_k^{(a-1)}-h_{k-1}^{(a-1)}`$, with $`h_{-1}^{(a-1)}=0`$. Multiplying by $`z^k`$ and summing shows that each added constraint retains at least a factor $`1-z`$ in the weighted count. The starting count is $`(1+z)^N`$.
@@ -21,7 +21,7 @@ D(\rho\|\tau_q^{\otimes N})
 \le \frac r2\log_2 b+\frac r2\log_2\log_2 b+O(r).
 ```
 
-To compare with the maximally mixed state, write $`\mu=\operatorname{Tr}(\rho\mathsf N)`$ for the mean excitation. Measuring $`\mathsf N`$ and applying relative-entropy data processing gives a bound on the mean shift. For a $`\mathrm{Bin}(N,q)`$ reference, the centered moment-generating function is at most $`\exp(Nt^2/8)`$ by the bounded-variable moment-generating-function inequality. The relative-entropy variational inequality, optimized over $`t`$, yields
+To compare with the maximally mixed state, write $`\mu=\mathrm{Tr}(\rho\mathsf N)`$ for the mean excitation. Measuring $`\mathsf N`$ and applying relative-entropy data processing gives a bound on the mean shift. For a $`\mathrm{Bin}(N,q)`$ reference, the centered moment-generating function is at most $`\exp(Nt^2/8)`$ by the bounded-variable moment-generating-function inequality. The relative-entropy variational inequality, optimized over $`t`$, yields
 
 ```math
 |\mu-Nq|\le \sqrt{\tfrac12 N(\ln 2)D(\rho\|\tau_q^{\otimes N})}.

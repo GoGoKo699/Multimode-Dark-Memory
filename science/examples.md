@@ -50,6 +50,4 @@ The full [finite output](../verification/results/dark_rank_checks.json) also lis
 
 ## 4. Why disjoint groups bound the worst case
 
-If $`r`$ independent profiles each act on a different group of about $`N/r`$ emitters, their dark spaces tensor together. The inherited one-mode count in a group of size $`b`$ is $`\binom{b}{\lfloor b/2\rfloor}`$. The product loses about $`\tfrac r2\log_2(N/r)`$ qubits. This supplies the matching-order example in the [rank law](rank-law.md), while the universal bound protects every allowed profile matrix.
-
-The matching statement concerns an order of redundancy. It does not establish a sharp leading constant or a generic-profile exact formula.
+If $`r`$ independent profiles each act on a different group of about $`N/r`$ emitters, their dark spaces tensor together. The inherited one-mode count in a group of size $`b`$ is $`\binom{b}{\lfloor b/2\rfloor}`$. The product loses about $`\tfrac r2\log_2(N/r)`$ qubits. This attains the sharp leading coefficient of the [rank law](rank-law.md#sharp-leading-asymptotics). The [overlap example](overlapping-profiles.md#2-an-exact-count-with-overlap) can lose more at the same size and rank, beginning with nine emitters and two profiles.

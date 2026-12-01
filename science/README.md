@@ -8,7 +8,7 @@ For $`N`$ two-level emitters and $`r`$ independent collective lowering profiles,
 \dim K_G\geq\frac{2^N}{\binom{N+r}{r}}.
 ```
 
-The worst-profile dark-code redundancy has order $`r\log(N/r)`$ when $`1\leq r=o(N)`$. Consequently a sublinear profile count permits $`N-o(N)`$ logical qubits. The guarantee is uniform over the supplied complex coupling matrix. It uses no distributional or permutation-symmetry promise.
+The worst-profile dark-code redundancy is asymptotic to $`\tfrac r2\log_2(N/r)`$ as $`N/r\to\infty`$. A sublinear profile count permits $`N-o(N)`$ logical qubits uniformly over the supplied complex coupling matrix. Disjoint uniform groups attain the leading coefficient, and an explicit overlapping rank-two family incurs a larger subleading penalty. The [sister capacity theorem](https://github.com/GoGoKo699/Loss-Limited-Dark-Memory/blob/main/science/vanishing-loss.md) extends the comparison to independent homogeneous local loss.
 
 The code is preserved in a full rotating-wave vacuum light–matter model. It does not require eliminating the reservoir into a Markov equation. Common emitter frequency, vacuum preparation and the supplied coupling-profile span are load-bearing assumptions. The theorem is about dark codes; it does not identify unrestricted passive capacity.
 
@@ -17,7 +17,8 @@ The code is preserved in a full rotating-wave vacuum light–matter model. It do
 | Question | Authoritative page |
 |---|---|
 | What information, dynamics and operations are supplied? | [Model and exact storage interface](model.md) |
-| Why are there exponentially many jointly dark states? | [Finite bound, proof and matching-order law](rank-law.md) |
+| Why are there exponentially many jointly dark states? | [Finite bound and sharp redundancy law](rank-law.md) |
+| Can overlapping profiles further reduce the dark space? | [Sharp coefficient and exact overlap count](overlapping-profiles.md) |
 | Can the code be computed and compiled, and what precision is paid? | [Encoding and precision](encoding-and-precision.md) |
 | What does a stored qubit look like? | [A four-emitter example and finite counts](examples.md) |
 | Which physical changes defeat the argument? | [Scope and limitations](limitations.md) |

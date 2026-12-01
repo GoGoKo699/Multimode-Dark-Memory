@@ -2,7 +2,7 @@
 
 [Learning overview](README.md) · [Scientific overview](../science/README.md) · [Worked memory](../science/examples.md)
 
-The educational anchor is Daniel A. Lidar, [*Review of Decoherence Free Subspaces, Noiseless Subsystems, and Dynamical Decoupling*, arXiv:1208.5791v3](https://arxiv.org/abs/1208.5791v3), dated 24 October 2013. Section and equation pointers below refer to that version. The review supplies the language of protected quantum information and the symmetric collective-noise baseline. The arbitrary-profile dimension argument, its redundancy law, and the stated compilation and precision account are supplied by this project's scientific pages.
+The educational anchor is Mark M. Wilde, [*From Classical to Quantum Shannon Theory*, arXiv:1106.1445v8](https://arxiv.org/abs/1106.1445v8), dated 14 July 2019. Use the [source bridge](anchor-and-bridge.md#2-exact-reading-locations-in-the-anchor) for the entropy, degradability and capacity route. Daniel A. Lidar’s [review, arXiv:1208.5791v3](https://arxiv.org/abs/1208.5791v3), remains supporting reading for protected-subspace physics. Section and equation pointers refer to these versions.
 
 The map allocates **ten milestones to background and preliminaries** and **twenty to the narrative and contribution**. The first phase joins local emitters, quantum channels, code spaces, and Hamiltonian invariance into the operational model. The second begins with a complete stored-qubit example, builds the rank argument into a global resource law, and then follows the information through a paid encoder, storage interval, and recovery. Its final milestones reconcile precision, evidence, attribution, and physical scope.
 
@@ -48,7 +48,7 @@ These are common understanding targets. Specialist proofs and calculations remai
 - **Understanding target:** Translate dimension into $`\lfloor\log_2D\rfloor`$ ordinary logical qubits, distinguish that count from a qudit description, and interpret rate as logical qubits per physical emitter.
 - **Dependencies and story role:** Gives M04 a quantitative information measure before any asymptotic claim.
 - **Conceptual connection:** Connects combinatorial code-space counts to operational memory size and makes integer rounding explicit.
-- **Source pointers:** Lidar III.B, Eqs. (58)–(61); [rank law 2](../science/rank-law.md#2-logical-qubits-and-the-sublinear-rank-regime).
+- **Source pointers:** Wilde §11.5, Theorem 11.5.1, and Lidar III.B, Eqs. (58)–(61); [rank law 2](../science/rank-law.md#2-logical-qubits-and-the-sublinear-rank-regime).
 
 ### M06 — Collective coupling, profile span, and oscillator count
 
@@ -159,18 +159,18 @@ These are common understanding targets. Specialist proofs and calculations remai
 ### M19 — Build a demanding profile family
 
 - **Central question:** Can allowed profiles force a substantial redundancy cost?
-- **Understanding target:** Explain the disjoint-group construction, factorization of its dark space, and use of the inherited one-mode count on each balanced group.
+- **Understanding target:** Explain the disjoint-group factorization and one-mode count on each balanced group. Derive the overlap count by replacing each collective lowering chain with a derivative and then summing its common-kernel dimensions.
 - **Dependencies and story role:** Reuses M09 after the universal guarantee in M18 to build an opposing example.
 - **Conceptual connection:** A known one-mode result becomes a many-profile resource obstruction through a physical partition of emitters.
-- **Source pointers:** [Rank law 5, finite converse construction](../science/rank-law.md#5-worst-profile-dark-code-redundancy); [worked example 4](../science/examples.md#4-why-disjoint-groups-bound-the-worst-case).
+- **Source pointers:** [Rank law 5, finite converse construction](../science/rank-law.md#5-worst-profile-dark-code-redundancy); [worked example 4](../science/examples.md#4-why-disjoint-groups-bound-the-worst-case); [exact overlapping count](../science/overlapping-profiles.md#2-an-exact-count-with-overlap).
 
-### M20 — Match the order of worst-profile redundancy
+### M20 — Derive the sharp leading coefficient
 
 - **Central question:** In what precise sense is the rank-dependent overhead unavoidable?
-- **Understanding target:** State the minimization over supplied rank-$`r`$ common kernels, combine its upper bound with M19, and distinguish matching order from a sharp constant or unrestricted passive-capacity optimum.
+- **Understanding target:** State the minimization over supplied rank-$`r`$ common kernels. Use the excitation tilt and relative-entropy bound to prove the upper coefficient $`\tfrac12`$, then explain why disjoint groups attain it and why the overlap comparison requires finer information.
 - **Dependencies and story role:** Integrates the universal argument and converse family into the quantitative resource law.
 - **Conceptual connection:** Makes the contribution a comparison under one declared code class and parameter regime, with inherited ingredients subtracted.
-- **Source pointers:** [Rank law 5, Theorem 3](../science/rank-law.md#5-worst-profile-dark-code-redundancy); [limitations, “What is optimized”](../science/limitations.md#what-is-optimized).
+- **Source pointers:** Wilde §11.8; [rank law 5, Theorem 3](../science/rank-law.md#5-worst-profile-dark-code-redundancy); [weighted proof](../science/overlapping-profiles.md#1-a-sharp-universal-noiseless-bound).
 
 ### M21 — Understand the uniform threshold and its endpoints
 
@@ -242,12 +242,12 @@ These are common understanding targets. Specialist proofs and calculations remai
 - **Understanding target:** Distinguish exact finite kernel counts, floating residuals, normalized-Choi diagnostics, analytical diamond bounds, generic compiler proofs, and physical assumptions. Identify the standard DFS, one-mode, module-bound, and synthesis ingredients.
 - **Dependencies and story role:** Integrates the proof and implementation narratives before their final synthesis.
 - **Conceptual connection:** Keeps the arbitrary-profile resource contribution separate from established dark-state physics and from evidence that has a narrower scope.
-- **Source pointers:** [Verification guide](../verification/README.md); [related work](../references/related-work.md); [source register](../references/source-register.md); [limitations](../science/limitations.md). Lidar II–V remain the single educational anchor.
+- **Source pointers:** [Verification guide](../verification/README.md); [related work](../references/related-work.md); [source register](../references/source-register.md); [limitations](../science/limitations.md). Wilde §§11.5 and 11.8 supply entropy foundations. Lidar II–V support the physical mechanism and its boundaries.
 
 ### M30 — Tell the complete storage story
 
 - **Central question:** What can this model now guarantee, from a supplied input to a recovered quantum output?
-- **Understanding target:** Connect the unknown reference-entangled register, known spatial profiles, chosen code and paid endpoints, untouched storage interval, and inverse recovery. State the arbitrary-sublinear-rank rate law, its dark-code-only converse, the smaller efficient-compilation regime, and the physical precision limits together.
+- **Understanding target:** Connect the unknown reference-entangled register, known spatial profiles, chosen code and paid endpoints, untouched storage interval, and inverse recovery. State the arbitrary-sublinear-rank rate law, the smaller efficient-compilation regime and the physical precision limits. Then explain how a small positive local loss changes the benchmark, why one uniform group has an exact capacity formula, and how overlap can increase the finite penalty without increasing the leading coefficient.
 - **Dependencies and story role:** Synthesizes M11–M29 into one end-to-end account; no later milestone is needed to supply a hidden assumption.
 - **Conceptual connection:** The number of independent spatial radiation patterns controls a worst-case redundancy law under a vacuum excitation-conserving interaction, while memory size, efficient access, and robustness remain distinct statements.
-- **Source pointers:** [Scientific overview](../science/README.md); [model](../science/model.md); [rank law](../science/rank-law.md); [encoding and precision](../science/encoding-and-precision.md); [limitations](../science/limitations.md).
+- **Source pointers:** [Scientific overview](../science/README.md); [model](../science/model.md); [rank law](../science/rank-law.md); [encoding and precision](../science/encoding-and-precision.md); [limitations](../science/limitations.md); Wilde §§13.5 and 24.7.2; [sister vanishing-loss result](https://github.com/GoGoKo699/Loss-Limited-Dark-Memory/blob/main/science/vanishing-loss.md).

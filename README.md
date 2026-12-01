@@ -9,9 +9,11 @@ For $`N`$ two-level emitters with an arbitrary supplied rank-$`r`$ matrix of col
 \left\lceil\frac{2^N}{\binom{N+r}{r}}\right\rceil.
 ```
 
-The worst-profile **dark-code redundancy** has order $`r\log(N/r)`$ for $`1\le r=o(N)`$. Every such profile sequence therefore permits $`N-o(N)`$ logical qubits. Uneven couplings and a growing number of profiles are allowed; permutation symmetry is not required.
+The worst-profile **dark-code redundancy** is asymptotic to $`\tfrac r2\log_2(N/r)`$ as $`N/r\to\infty`$. Every such profile sequence permits $`N-o(N)`$ logical qubits, including uneven couplings and growing rank. [Overlapping profiles](science/overlapping-profiles.md) can force a larger finite penalty than disjoint uniform groups at the same rank.
 
 **[Read the science](science/README.md)** · [Learn the argument](learning/README.md) · [30 milestones](learning/milestones.md) · [Four-emitter stored qubit](science/examples.md) · [Reproduce the checks](verification/README.md)
+
+**Sister project.** [Loss-Limited-Dark-Memory](https://github.com/GoGoKo699/Loss-Limited-Dark-Memory) uses the excitation-weighted dark count to compare the quantum capacity under homogeneous local loss with independent amplitude damping. Its [vanishing-loss theorem](https://github.com/GoGoKo699/Loss-Limited-Dark-Memory/blob/main/science/vanishing-loss.md) gives the size–loss crossover and the exact finite capacity for one uniform group.
 
 ## Write, hold and read
 
@@ -26,7 +28,7 @@ The [compilation theorem](science/encoding-and-precision.md#1-endpoint-compilati
 | Result | Guarantee and scope |
 |---|---|
 | Finite dark-space bound | Uniform over every supplied complex profile matrix; a commuting-nilpotent dimension argument. |
-| Matching redundancy order | Disjoint collective-decay groups supply a worst-profile example with the same order, up to constants. This optimizes the common-kernel code class. |
+| Sharp leading redundancy | Disjoint uniform groups attain the coefficient $`\tfrac12`$ in the common-kernel code class. Overlapping profiles can increase the subleading penalty. |
 | Exact passive vacuum storage | The full rotating-wave light–matter interaction vanishes on the code tensor reservoir vacuum. No bath Markov approximation is needed. |
 | Stationary code | Selecting one excitation sector costs at most another $`\log_2(N+1)`$ qubits and removes logical free-precession phases. |
 | Paid endpoint compilation | For fixed $`r`$, or $`r=o(\log N)`$, logarithmic blocks give rate one with polynomial classical and circuit cost for exact rational coupling data. |
@@ -59,7 +61,7 @@ Standard DFS criteria and the single-mode high-rate count are inherited. The [co
 
 ## Learn the argument
 
-The [learning route](learning/README.md) starts with the stored-qubit example and connects protected-subspace physics to the counting theorem and paid encoder. Its single educational anchor is Daniel A. Lidar's DFS review, [arXiv:1208.5791v3](https://arxiv.org/abs/1208.5791v3), 24 October 2013. The [source bridge](learning/anchor-and-bridge.md) translates the review's assumptions and notation; the [30-milestone map](learning/milestones.md) follows the project's background and contribution through to its resource and evidence limits.
+The [learning route](learning/README.md) starts with the stored-qubit example and connects protected-subspace physics to the counting theorem and paid encoder. Its educational anchor is Mark M. Wilde’s *From Classical to Quantum Shannon Theory*, [arXiv:1106.1445v8](https://arxiv.org/abs/1106.1445v8). The [source bridge](learning/anchor-and-bridge.md) connects relative entropy and coherent information to the sharp count and local-loss comparison. The [30 milestones](learning/milestones.md) retain Daniel A. Lidar’s review as a supporting source for decoherence-free-subspace physics.
 
 ## Reproduce
 

@@ -38,3 +38,5 @@ The generic block compiler is proved with explicit finite-input and gate-model a
 - [Full vacuum Hamiltonian checks](results/vacuum_results.json).
 
 After changing a scientific claim, matrix convention or verification program, rerun the affected commands and reconcile the explanation with their actual outputs. The [hosted mathematics workflow](hosted_math/README.md) separately compares the proposed source with GitHub's actual rendering at both viewport widths.
+
+The [joint verifier](https://github.com/GoGoKo699/Loss-Limited-Dark-Memory/blob/main/verification/verify_dark_capacity.py) checks the [three-group overlap count](../science/overlapping-profiles.md) at 3, 6 and 9 emitters and the finite nine-emitter comparison with every disjoint uniform split, including unused emitters.

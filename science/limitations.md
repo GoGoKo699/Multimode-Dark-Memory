@@ -13,7 +13,7 @@ The resource law concerns exact passive dark codes under supplied lowering profi
 
 ## What is optimized
 
-The [matching-order bound](rank-law.md) optimizes the dimension of the common dark-kernel code over coupling profiles. It does not optimize all passive memory encodings, noiseless subsystems, transient recoveries or reservoir-assisted protocols. A particular channel may preserve information beyond the common kernel. The project does not assert that its kernel code is optimal for every profile.
+The [sharp leading bound](rank-law.md#sharp-leading-asymptotics) concerns the dimension of the common dark-kernel code over coupling profiles. It does not optimize all passive memory encodings, noiseless subsystems, transient recoveries or reservoir-assisted protocols. A particular channel may preserve information beyond the common kernel. The project does not assert that its kernel code is optimal for every profile.
 
 The code is a vacuum-conditioned passive quantum memory. It is not a Hamiltonian decoherence-free subspace for every initial bath state. This distinction is part of established DFS theory; the [source comparison](../references/related-work.md) credits it explicitly.
 
@@ -27,4 +27,4 @@ For fixed rank, or $`r=o(\log N)`$, the block construction has polynomial endpoi
 
 Generic extended free-space ensembles have a full-rank radiative kernel and coherent Green-function exchange. They are not automatically examples of exact finite spatial rank. Spherical-harmonic truncation can supply an approximate low-rank dissipator, but using it for storage requires a separate bound on the residual generator and a compatible coherent Hamiltonian. The validity of any Markov or instantaneous-propagation asymptotic must also be justified.
 
-Those conditional spatial extensions are not needed for the full vacuum cavity theorem. No unconditional free-space, finite-temperature or independent-local-noise protection is claimed here.
+Those conditional spatial extensions are not needed for the full vacuum cavity theorem. The mode-truncation model supplies no unconditional free-space or finite-temperature guarantee. The [sister capacity theorem](https://github.com/GoGoKo699/Loss-Limited-Dark-Memory/blob/main/science/vanishing-loss.md) treats homogeneous independent amplitude damping within the dark-input architecture.

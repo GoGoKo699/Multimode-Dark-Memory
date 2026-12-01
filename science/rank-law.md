@@ -214,7 +214,7 @@ N-\sum_{a=1}^{r}
 
 The bound requires no assertion that this matrix is the exact minimizer.
 
-### Matching asymptotic order
+### Sharp leading asymptotics
 
 The central-binomial estimate
 
@@ -231,14 +231,21 @@ has a constant uniform for integer $`b\ge1`$. Since the balanced group sizes are
 \le r\log\left(\frac{e(N+r)}r\right).
 ```
 
-**Theorem 3.** In the regime $`1\le r=o(N)`$,
+The [excitation-weighted argument](overlapping-profiles.md#1-a-sharp-universal-noiseless-bound) improves the universal upper bound to
 
 ```math
-\Delta(N,r)
-=\Theta\!\left(r\log\frac Nr\right).
+\Delta(N,r)\le
+\frac r2\log\frac Nr+\frac r2\log\log\frac Nr+O(r)
+\qquad(N/r\to\infty).
 ```
 
-The multiplicative order is matched; the leading constant is not. The statement is compatible with the sharper known coefficient at one mode. It identifies how worst-profile dark-code redundancy grows with radiative rank, without claiming an exact finite-rank minimum.
+**Theorem 3.** Uniformly along sequences with $`1\le r=o(N)`$,
+
+```math
+\Delta(N,r)=\left(\frac12+o(1)\right)r\log\frac Nr.
+```
+
+The two bounds give the same leading coefficient. The [exact rank-two overlap example](overlapping-profiles.md#2-an-exact-count-with-overlap) exceeds the penalty of every disjoint rank-two family for sufficiently large $`N`$.
 
 ## 6. Why sublinear rank is the uniform rate-one threshold
 

@@ -6,9 +6,19 @@ The matching machine-readable bibliography is [bibliography.bib](bibliography.bi
 
 ## Educational anchor
 
+### Wilde19 — Entropy, coherent information and quantum capacity
+
+Mark M. Wilde, **From Classical to Quantum Shannon Theory**, [arXiv:1106.1445v8](https://arxiv.org/abs/1106.1445v8), 14 July 2019. Use the [versioned PDF](https://arxiv.org/pdf/1106.1445v8) for the section numbering.
+
+- **Inspected:** §§11.5 and 11.8, including relative-entropy monotonicity, §13.5 on coherent information and degradability, and §24.7.2, Proposition 24.7.2, on the amplitude-damping capacity.
+- **Attribution:** quantum information and coding foundations translated in the [source bridge](../learning/anchor-and-bridge.md).
+- **Boundary:** the profile-weighted common-kernel bound and explicit overlap count are supplied by the projects’ scientific pages.
+
+## Supporting protected-subspace source
+
 ### Lidar13 — Protected-subspace foundations
 
-Daniel A. Lidar, **Review of Decoherence Free Subspaces, Noiseless Subsystems, and Dynamical Decoupling**, [arXiv:1208.5791v3](https://arxiv.org/abs/1208.5791v3), 24 October 2013. Published in *Advances in Chemical Physics* **154**, 295–354 (2014), [DOI](https://doi.org/10.1002/9781118742631.ch11). The selected reading source is the versioned preprint.
+Daniel A. Lidar, **Review of Decoherence Free Subspaces, Noiseless Subsystems, and Dynamical Decoupling**, [arXiv:1208.5791v3](https://arxiv.org/abs/1208.5791v3), 24 October 2013. Published in *Advances in Chemical Physics* **154**, 295–354 (2014), [DOI](https://doi.org/10.1002/9781118742631.ch11). The supporting reading uses the versioned preprint.
 
 - **Inspected:** Sections II.B–D, including the separate Kraus and Hamiltonian conditions; IV.E, Eqs. (86)–(90), on collective-SU(2) singlet encoding rate; V.A, Theorem 2 and Eqs. (99)–(100), on noiseless-subsystem algebra.
 - **Attribution:** educational foundations and notation translated in the [source bridge](../learning/anchor-and-bridge.md).

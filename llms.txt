@@ -21,3 +21,8 @@ Main scope: a common-frequency excitation-conserving rotating-wave model, bath v
 Keep dark-code redundancy distinct from unrestricted passive quantum capacity. Fixed-excitation codes are stationary; general dark codes undergo known free precession. Polynomial endpoint compilation is established only in the specified fixed/slowly-growing-rank regime. No generic free-space, finite-temperature, local-noise or experimental-calibration guarantee follows.
 
 Learning starts with the four-emitter stored qubit and uses Wilde arXiv:1106.1445v8 as the common anchor for storage rates, coherent information and the comparison with local damping. Lidar arXiv:1208.5791v3 supplies supplementary DFS foundations. Use the bridge to translate both sources into the lowering-only vacuum model.
+
+## Which modes survive absorption as well as emission?
+
+- [Argument and assumptions](science/two-sided-darkness.md) — When both raising and lowering couplings must vanish, the dark space factors into singlets on classes of equal profile columns up to phase, so even a single inhomogeneous mode can leave no dark vector.
+- [Finite example](verification/check_two_sided_darkness.py) — Directly stacks the full raising and lowering matrices for four small profiles, including phase-equivalent and uncoupled columns. The computation tests exact-model examples numerically.

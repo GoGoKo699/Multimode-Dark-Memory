@@ -32,3 +32,7 @@ The proof is short because the lowering constraints commute and are jointly nilp
 The information-theoretic bound holds for every sublinear $`r`$. A general global encoder may be expensive. For fixed $`r`$, and more generally $`r=o(\log N)`$, logarithmic-size blocks give a rate approaching one with polynomial classical computation and polynomial circuit size under an exact rational-coefficient input model. The [compiler account](encoding-and-precision.md) separates that statement from experimental calibration and from storage under imperfectly known couplings.
 
 No additional quantum carrier holds part of the input during storage. Temporary workspace is confined to encoding and recovery. A stationary fixed-excitation subcode removes the need to track a logical free-precession phase, at a further cost of at most $`\log_2(N+1)`$ qubits for the global code.
+
+## Which modes survive absorption as well as emission?
+
+When both raising and lowering couplings must vanish, the dark space factors into singlets on classes of equal profile columns up to phase, so even a single inhomogeneous mode can leave no dark vector. [Proof](two-sided-darkness.md) · [Calculation](../verification/check_two_sided_darkness.py)

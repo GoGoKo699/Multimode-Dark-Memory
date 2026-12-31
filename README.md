@@ -78,6 +78,12 @@ Outputs go to `build/`. The [verification guide](verification/README.md) disting
 
 The core model assumes a common emitter frequency, an initially vacuum reservoir and excitation-conserving rotating-wave coupling through the supplied span. Generic frequency disorder, counterrotating interactions, thermal photons and independent local noise can invalidate the dark code. General sublinear rank gives an existence guarantee; the polynomial compiler covers only its stated slower-rank regime. The result is not unrestricted passive-capacity optimality or unconditional free-space protection. See [limitations](science/limitations.md).
 
+## Which modes survive absorption as well as emission?
+
+When both raising and lowering couplings must vanish, the dark space factors into singlets on classes of equal profile columns up to phase, so even a single inhomogeneous mode can leave no dark vector.
+
+[Proof and scope](science/two-sided-darkness.md) · [Reproduce the calculation](verification/README.md#two-sided-darkness)
+
 ## Purpose and contact
 
 This repository serves as a record of the work and a guide for the author’s self-directed learning. For discussion or potential collaboration, please contact Ruge Lin at [gogoko699@gmail.com](mailto:gogoko699@gmail.com).

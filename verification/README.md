@@ -40,3 +40,21 @@ The generic block compiler is proved with explicit finite-input and gate-model a
 After changing a scientific claim, matrix convention or verification program, rerun the affected commands and reconcile the explanation with their actual outputs. The [hosted mathematics workflow](hosted_math/README.md) separately compares the proposed source with GitHub's actual rendering at both viewport widths.
 
 The [joint verifier](https://github.com/GoGoKo699/Loss-Limited-Dark-Memory/blob/main/verification/verify_dark_capacity.py) checks the [three-group overlap count](../science/overlapping-profiles.md) at 3, 6 and 9 emitters and the finite nine-emitter comparison with every disjoint uniform split, including unused emitters.
+
+## Two sided darkness
+
+[Proof](../science/two-sided-darkness.md) · [Script](check_two_sided_darkness.py)
+
+Directly stacks the full raising and lowering matrices for four small profiles, including phase-equivalent and uncoupled columns. The computation tests exact-model examples numerically.
+
+Run with Python 3.11 or later with NumPy at the repository root, keeping assertions enabled.
+
+```bash
+python3 verification/check_two_sided_darkness.py
+```
+
+Expected output follows.
+
+```text
+Simultaneous nullities: 2 0 1 2
+```

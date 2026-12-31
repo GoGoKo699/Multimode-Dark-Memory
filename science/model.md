@@ -160,3 +160,7 @@ Endpoint operations may jointly address emitters. Their ideal existence, efficie
 The result concerns this vacuum interaction class and its common-kernel codes. It does not establish storage against arbitrary thermal noise, independent emission, profile drift outside the known span, counterrotating light–matter coupling, or a generic free-space exchange Hamiltonian. It is not an unrestricted quantum-capacity or fault-tolerance theorem.
 
 The dark-space annihilation criterion and its passive-memory interpretation are established decoherence-free-subspace theory. The [related-work comparison](../references/related-work.md) credits that foundation and distinguishes the arbitrary-profile radiative-rank law from earlier symmetric and single-mode constructions.
+
+## Which modes survive absorption as well as emission?
+
+When both raising and lowering couplings must vanish, the dark space factors into singlets on classes of equal profile columns up to phase, so even a single inhomogeneous mode can leave no dark vector. See the [derivation and assumptions](two-sided-darkness.md).

@@ -26,3 +26,6 @@ Learning starts with the four-emitter stored qubit and uses Wilde arXiv:1106.144
 
 - [Argument and assumptions](science/two-sided-darkness.md) — When both raising and lowering couplings must vanish, the dark space factors into singlets on classes of equal profile columns up to phase, so even a single inhomogeneous mode can leave no dark vector.
 - [Finite example](verification/check_two_sided_darkness.py) — Directly stacks the full raising and lowering matrices for four small profiles, including phase-equivalent and uncoupled columns. The computation tests exact-model examples numerically.
+
+The worst stationary dark code loses (r+1) log₂(N/r)/2 + O(r) qubits, fixing the additional cost of storage at a single excitation number.
+https://github.com/GoGoKo699/Multimode-Dark-Memory/blob/main/science/stationary-volume.md

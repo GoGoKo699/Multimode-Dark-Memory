@@ -12,6 +12,12 @@ The worst-profile dark-code redundancy is asymptotic to $`\tfrac r2\log_2(N/r)`$
 
 The code is preserved in a full rotating-wave vacuum light–matter model. It does not require eliminating the reservoir into a Markov equation. Common emitter frequency, vacuum preparation and the supplied coupling-profile span are load-bearing assumptions. The theorem is about dark codes; it does not identify unrestricted passive capacity.
 
+## What does a fixed excitation number cost?
+
+The worst stationary dark code loses (r+1) log₂(N/r)/2 + O(r) qubits, fixing the additional cost of storage at a single excitation number.
+
+[Read the argument](stationary-volume.md) · [Check the example](../verification/check_stationary_volume.py)
+
 ## Read the argument
 
 | Question | Authoritative page |

@@ -15,6 +15,14 @@ The worst-profile **dark-code redundancy** is asymptotic to $`\tfrac r2\log_2(N/
 
 **Sister project.** [Loss-Limited-Dark-Memory](https://github.com/GoGoKo699/Loss-Limited-Dark-Memory) uses the excitation-weighted dark count to compare the quantum capacity under homogeneous local loss with independent amplitude damping. Its [vanishing-loss theorem](https://github.com/GoGoKo699/Loss-Limited-Dark-Memory/blob/main/science/vanishing-loss.md) gives the size–loss crossover and the exact finite capacity for one uniform group.
 
+## What does a fixed excitation number cost?
+
+The worst stationary dark code loses (r+1) log₂(N/r)/2 + O(r) qubits, fixing the additional cost of storage at a single excitation number.
+
+[Read the argument](science/stationary-volume.md) · [Check the example](verification/check_stationary_volume.py)
+
+Run `python3 verification/check_stationary_volume.py` from the repository root.
+
 ## Write, hold and read
 
 1. **Compile the blocks.** Supply the exact complex-rational lowering profiles and an endpoint error budget. Partition the emitters into logarithmic-size blocks. Within each excitation sector, stack the restricted lowering matrices and compute their [common nullspace](science/encoding-and-precision.md#3-exact-classical-linear-algebra). Pick the sector with the largest dark dimension in each block and keep the largest power of two of its orthonormal basis states. Complete the chosen encoding columns to a block unitary and [compile it](science/encoding-and-precision.md#4-from-block-matrices-to-circuits) into CNOTs and single-qubit rotations.
